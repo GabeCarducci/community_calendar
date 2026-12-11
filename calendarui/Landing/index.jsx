@@ -50,7 +50,7 @@ function LandingPage() {
       <header className="navbar">
         {isAuthenticated && (
           <a className="logo" href="/">
-            <img className="logo-logo" src="https://i.postimg.cc/1tbn8tT4/New-Calendar-Logo.png" alt="" />
+            <img className="logo-image" src="https://i.postimg.cc/1tbn8tT4/New-Calendar-Logo.png" alt="" />
             <span>Community Calendar</span>
           </a>
         )}

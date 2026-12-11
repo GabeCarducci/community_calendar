@@ -50,7 +50,7 @@ function LandingPage() {
       <header className="navbar">
         {isAuthenticated && (
           <a className="logo" href="/">
-            <img className="logo-image" src="https://i.postimg.cc/1tbn8tT4/New-Calendar-Logo.png" alt="" />
+            <img className="logo-image" src="/community-calendar-logo.png" alt="" />
             <span>Community Calendar</span>
           </a>
         )}
@@ -71,7 +71,7 @@ function LandingPage() {
       <main className="landing-main">
         <section className="hero">
         {!isAuthenticated && (
-          <img className="ComCal-logo" src="https://i.postimg.cc/Dwx9Qbc8/Calendar-(1).png" alt="Community Calendar" />
+          <img className="ComCal-logo" src="/community-calendar-logo.png" alt="Community Calendar" />
         )}
           <h1>Your community.<br />All in one calendar.</h1>
           {!isAuthenticated && (

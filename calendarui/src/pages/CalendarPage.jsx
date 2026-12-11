@@ -99,7 +99,7 @@ export default function CalendarPage({ initialCalendarId = null, onHome }) {
       </h1>
 
       {hasCalendars === null ? (
-        <p>Loading your calendars…</p>
+        <p>Loading your calendars… </p>
       ) : showPicker ? (
         <>
           <p className="removed-notice" role="status">{removedNotice}</p>

@@ -103,7 +103,7 @@ h1 {
     letter-spacing: -0.05em;
 }
 
-.hero-logo {
+.ComCal-logo {
     display: block;
     width: clamp(140px, 28vw, 240px);
     height: auto;

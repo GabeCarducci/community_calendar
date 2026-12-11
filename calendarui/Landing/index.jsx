@@ -50,7 +50,7 @@ function LandingPage() {
       <header className="navbar">
         {isAuthenticated && (
           <a className="logo" href="/">
-            <img className="logo-image" src="https://i.postimg.cc/1tbn8tT4/New-Calendar-Logo.png" alt="" />
+            <img className="ComCal-logo" src="https://i.postimg.cc/1tbn8tT4/New-Calendar-Logo.png" alt="" />
             <span>Community Calendar</span>
           </a>
         )}
@@ -71,7 +71,7 @@ function LandingPage() {
       <main className="landing-main">
         <section className="hero">
         {!isAuthenticated && (
-          <img className="hero-logo" src="https://i.postimg.cc/Dwx9Qbc8/Calendar-(1).png" alt="Community Calendar" />
+          <img className="ComCal-logo" src="https://i.postimg.cc/Dwx9Qbc8/Calendar-(1).png" alt="Community Calendar" />
         )}
           <h1>Your community.<br />All in one calendar.</h1>
           {!isAuthenticated && (
@@ -101,24 +101,6 @@ function LandingPage() {
         </section>
 
         {isAuthenticated && <RecentCalendars onOpen={openCalendar} />}
-
-        {/* <section id="about" className="section about">
-          <h2>Good plans start here</h2>
-          <div className="steps">
-            <div>
-              <h3>1. Find an event</h3>
-              <p>Discover something happening nearby.</p>
-            </div>
-            <div>
-              <h3>2. Check the details</h3>
-              <p>See when and where it’s happening.</p>
-            </div>
-            <div>
-              <h3>3. Make a plan</h3>
-              <p>Bring a friend and join your community.</p>
-            </div>
-          </div>
-        </section> */}
       </main>
 
       <footer>Community Calendar · Make room for community.</footer>
